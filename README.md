@@ -41,21 +41,21 @@ The estimated negative association persisted after adding controls. The wage int
 
 ### Exploratory analysis
 
-![Distribution of daily working minutes](visualizations/working-time-distribution.png)
+![Distribution of daily working minutes](visualizations/IMG_5255.png)
 
 The working-time distribution includes a large concentration at zero, which reflects survey days without recorded work rather than necessarily unemployment.
 
-![Distribution of daily social minutes](visualizations/social-time-distribution.png)
+![Distribution of daily social minutes](visualizations/IMG_5256.png)
 
 ### Regression relationship
 
-![Working time versus social activity with fitted line](visualizations/work-social-fitted-line.png)
+![Working time versus social activity with fitted line](visualizations/IMG_5257.png)
 
 The fitted line illustrates a negative association, with substantial variation around the model predictions.
 
 ### Model diagnostics
 
-![Baseline residuals versus working time](visualizations/working-time-residuals.png)
+![Baseline residuals versus working time](visualizations/IMG_5258.png)
 
 The changing residual spread motivates formal testing of the constant-variance assumption. All figures are extracted from the original collaborative report (pages 2, 4 and 8).
 
