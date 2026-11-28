@@ -12,7 +12,11 @@ The baseline multiple regression estimated that an additional hour of work was a
 
 ## My contribution
 
-I authored the final 11-page research report, synthesizing our group's statistical outputs, visualizations, model comparisons, diagnostic results and methodological limitations into a coherent research narrative. The underlying analysis was collaborative; this portfolio does not claim sole authorship of the original R code or visualizations.
+I actively contributed to the development of R code, econometric analysis, and interpretation of statistical results throughout this collaborative research project. My contributions included statistical programming, evaluating regression outputs, interpreting model diagnostics, and assessing methodological limitations.
+
+I also authored the final 11-page research report, synthesizing quantitative findings, data visualizations, model comparisons, and recommendations for further analysis into a comprehensive research document.
+
+This project demonstrates my ability to apply statistical programming, economic reasoning, quantitative analysis, and technical communication to empirical research.
 
 ## Data and methodology
 
